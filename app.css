@@ -2273,3 +2273,10 @@ p {
 .hero-art img[src*="sent"] {
   transform: translateY(-12%) scale(1.23);
 }
+
+/* Keep both ends of horizontal poses inside narrow thumbnails. */
+:is(.exercise-figure, .hero-art)
+  img:is([src*="flex."], [src*="plan."], [src*="bici."], [src*="puente."]) {
+  object-fit: contain;
+  max-width: 100%;
+}

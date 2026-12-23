@@ -1,5 +1,5 @@
 // Reto 30: app shell local, navegación con actualización cuando hay conexión.
-const CACHE = "reto30-offline-v8";
+const CACHE = "reto30-offline-v8.1";
 const CORE = [
   "./motion.js?v=8",
   "./studio.js?v=8",
@@ -9,7 +9,7 @@ const CORE = [
     .map((id) => "./poses/" + id + ".webp"),
   "./",
   "./index.html",
-  "./app.css?v=8",
+  "./app.css?v=8.1",
   "./app.js?v=8",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
